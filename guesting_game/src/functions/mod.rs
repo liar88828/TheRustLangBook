@@ -1,6 +1,7 @@
 pub mod compound_type;
 pub mod control_flow;
 pub mod data_type;
+pub mod enum_and_pattern_matcing;
 pub mod guesting_game;
 pub mod my_function;
 pub mod ownership_tutorial;
