@@ -7,13 +7,16 @@ use std::io::{
     Result as IoResult,
     // Write
 };
-
 mod another_one;
 
 // pub mod front_of_house;
 pub fn function1() -> Result {
     another_one::another_one();
     Ok(())
+}
+
+pub fn add_two(value: i32) -> i32 {
+    value + 2
 }
 
 fn fucntion2() -> IoResult<()> {
