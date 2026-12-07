@@ -13,5 +13,7 @@ pub mod ownership_tutorial;
 pub mod stack_and_heap;
 pub mod struct_tutorial;
 pub mod test_function;
+pub mod test_lib;
+pub mod test_lib_2;
 pub mod traits_tutor;
 pub mod variable;
