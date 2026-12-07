@@ -2,7 +2,11 @@
 //  use on this  in this
 
 use std::fmt::*;
-use std::io::{self, Result as IoResult, Write};
+use std::io::{
+    // self,
+    Result as IoResult,
+    // Write
+};
 
 mod another_one;
 
@@ -59,8 +63,8 @@ mod back_to_house {
 }
 
 pub fn eat_at_restaurat() {
-    let order1 = back_to_house::Appetizer::Soup;
-    let order2 = back_to_house::Appetizer::Salad;
+    // let order1 = back_to_house::Appetizer::Soup;
+    // let order2 = back_to_house::Appetizer::Salad;
 }
 
 pub fn eat_at_restaurant_2() {
