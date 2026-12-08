@@ -8,6 +8,7 @@ pub mod error_handling;
 pub mod generic;
 pub mod guesting_game;
 pub mod hello_world;
+pub mod iterator;
 pub mod lifetimes;
 pub mod my_function;
 pub mod ownership_tutorial;
