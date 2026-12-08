@@ -17,3 +17,4 @@ pub mod test_lib;
 pub mod test_lib_2;
 pub mod traits_tutor;
 pub mod variable;
+pub mod writing_cli;
