@@ -4,6 +4,7 @@ pub mod compound_type;
 pub mod control_flow;
 pub mod data_type;
 pub mod deref_trait;
+pub mod drop_trait;
 pub mod enum_and_pattern_matcing;
 pub mod error_handling;
 pub mod generic;
