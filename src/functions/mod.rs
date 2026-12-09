@@ -18,6 +18,7 @@ pub mod iterator_in;
 pub mod lifetimes;
 pub mod message_passing;
 pub mod my_function;
+pub mod oop;
 pub mod ownership_tutorial;
 pub mod publishing;
 pub mod refrence_cycles;
