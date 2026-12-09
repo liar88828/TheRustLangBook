@@ -16,6 +16,7 @@ pub mod interior_mutability;
 pub mod iterator;
 pub mod iterator_in;
 pub mod lifetimes;
+pub mod message_passing;
 pub mod my_function;
 pub mod ownership_tutorial;
 pub mod publishing;
