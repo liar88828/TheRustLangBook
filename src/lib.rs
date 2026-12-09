@@ -9,6 +9,56 @@ use std::{env, fmt::*};
 use std::{error::Error, fs};
 mod another_one;
 
+// # My Crate
+//
+// `my_crate` is a collection of utility to make performing certain
+// calculates more convenient
+
+/// Add one to the number given
+///
+///# Example
+///
+///
+/// ```
+/// let arg = 5;
+/// let answer =ny_create::add_one(arg);
+///
+/// assert_eq!(6, answer);
+///
+/// ```
+pub fn add_one(x: i32) -> i32 {
+    x + 1
+}
+
+pub use self::kinds::{PrimaryColor, SecondaryColor};
+pub use self::utils::mix;
+
+pub mod kinds {
+    /// The primary color according to the RYB color model
+    pub enum PrimaryColor {
+        Red,
+        Yellow,
+        Blue,
+    }
+    /// The secondary colors according to the RYB color model
+    pub enum SecondaryColor {
+        Orange,
+        Green,
+        Purple,
+    }
+}
+
+pub mod utils {
+    use crate::kinds::{PrimaryColor, SecondaryColor};
+
+    pub fn mix(c1: PrimaryColor, c2: SecondaryColor) -> SecondaryColor {
+        //--snip--
+        // ACCORDING_END :here
+        SecondaryColor::Orange
+        //ANCHOR:here
+    }
+}
+
 pub fn run(config: Config) -> std::result::Result<(), Box<dyn Error>> {
     let contents = fs::read_to_string(config.filename)?;
     // .expect("Some was Wrong");

@@ -2,8 +2,18 @@
 name = "guesting_game"
 version = "0.1.0"
 edition = "2024"
+author = ["bogman"]
+description = "A library for modeling artistic concepts"
+license = "MIT"
 
 [dependencies]
 colored = "3.1.1"
 rand = "0.10.4"
 unicode-segmentation = "1.13.3"
+
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+opt-level = 3
