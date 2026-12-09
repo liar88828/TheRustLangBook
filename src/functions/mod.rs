@@ -14,6 +14,7 @@ pub mod lifetimes;
 pub mod my_function;
 pub mod ownership_tutorial;
 pub mod publishing;
+pub mod smart_pointer;
 pub mod stack_and_heap;
 pub mod struct_tutorial;
 pub mod test_function;
