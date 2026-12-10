@@ -29,6 +29,7 @@ pub mod struct_tutorial;
 pub mod test_function;
 pub mod test_lib;
 pub mod test_lib_2;
+pub mod trait_object;
 pub mod traits_tutor;
 pub mod variable;
 pub mod writing_cli;
