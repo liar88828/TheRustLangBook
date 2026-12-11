@@ -22,6 +22,7 @@ pub mod message_passing;
 pub mod my_function;
 pub mod oop;
 pub mod ownership_tutorial;
+pub mod pattent_syntax;
 pub mod publishing;
 pub mod refrence_cycles;
 pub mod sharing_state;
