@@ -34,5 +34,6 @@ pub mod test_lib;
 pub mod test_lib_2;
 pub mod trait_object;
 pub mod traits_tutor;
+pub mod unsafe_rust;
 pub mod variable;
 pub mod writing_cli;
