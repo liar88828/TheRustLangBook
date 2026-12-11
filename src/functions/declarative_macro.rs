@@ -1,0 +1,21 @@
+#[test]
+fn feature_declarative_macro() {
+    let v1: Vec<u32> = vec![1, 2, 3];
+    let v2: Vec<&str> = vec!["a", "b", "c", "d", "e"];
+}
+// #[macro_export]
+// macro_rules! vec {
+//      [1,2,3]
+//     ($($x:expr),*) => {
+//         {
+//             let mut temp_vec = Vec::new();
+//    temp_vec.push(1);
+//    temp_vec.push(2);
+//    temp_vec.push(3);
+//             $(
+//                 temp_vec.push($x);
+//             )*
+//             temp_vec
+//         }
+//     };
+// }

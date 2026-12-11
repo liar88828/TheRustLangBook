@@ -8,6 +8,7 @@ pub mod control_flow;
 pub mod counting_refrence;
 pub mod createing_threads;
 pub mod data_type;
+pub mod declarative_macro;
 pub mod deref_trait;
 pub mod design_pattent;
 pub mod drop_trait;
