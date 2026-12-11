@@ -27,6 +27,7 @@ pub mod my_function;
 pub mod oop;
 pub mod ownership_tutorial;
 pub mod pattent_syntax;
+pub mod procedural_macros;
 pub mod publishing;
 pub mod refrence_cycles;
 pub mod sharing_state;
